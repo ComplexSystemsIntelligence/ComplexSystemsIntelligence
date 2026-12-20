@@ -106,6 +106,13 @@ Issues pages.
     <a href="https://complexsystemsintelligence.github.io/fuzzyclust/"><b>Documentation</b></a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Book online</a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub">EPUB</a> · <a href="https://pypi.org/project/fuzzyclust/">PyPI</a> · <a href="https://github.com/ComplexSystemsIntelligence/fuzzyclust">Source</a> · <a href="https://doi.org/10.5281/zenodo.24543754">DOI</a></td>
   </tr>
   <tr>
+    <td valign="top" width="24%"><a href="https://complexsystemsintelligence.github.io/biclustkit/"><img src="assets/covers/biclustkit.png" width="130" alt="Cover: Finding Blocks in Data"></a></td>
+    <td valign="top"><b><a href="https://github.com/ComplexSystemsIntelligence/biclustkit">biclustkit</a></b>: biclustering, multi-way and multi-block clustering in Python<br>
+    A scikit-learn compatible toolbox for finding blocks in data: the classic biclustering algorithms, exact enumeration of closed biclusters, co-clustering by spectral, modularity, seriation and latent block models, sparse factor models, Boolean matrix and tensor factorization, fuzzy co-clustering, closed n-sets and tensor block models, multidimensional multiblock clustering (MDMBC), blocks across linked tables, and the measures, tests and pictures that tell real blocks from noise. With a 244-page open book (CC BY 4.0) that traces every algorithm step by step, and 39 runnable examples.<br>
+    <code>pip install biclustkit</code><br>
+    <a href="https://complexsystemsintelligence.github.io/biclustkit/"><b>Documentation</b></a> · <a href="https://complexsystemsintelligence.github.io/biclustkit/book/">Book online</a> · <a href="https://complexsystemsintelligence.github.io/biclustkit/biclustkit-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/biclustkit/biclustkit-book.epub">EPUB</a> · <a href="https://pypi.org/project/biclustkit/">PyPI</a> · <a href="https://github.com/ComplexSystemsIntelligence/biclustkit">Source</a><!--DOI--></td>
+  </tr>
+  <tr>
     <td valign="top" width="24%"><b>Research code</b></td>
     <td valign="top"><a href="https://github.com/abonyilab">github.com/abonyilab</a>: <a href="https://github.com/abonyilab/NOCAD">NOCAD</a> (network-based observability and controllability analysis of dynamical systems), <a href="https://github.com/abonyilab/HAT-VIS_MATLAB">HAT-VIS</a> (hypergraph visualisation), <a href="https://github.com/abonyilab/Operator-4.0-Laboratory">Operator 4.0 Laboratory</a></td>
   </tr>
@@ -127,6 +134,7 @@ The full list of programs and datasets is on the [group website](https://www.abo
 
 ## Monographs
 
+- J. Abonyi: [*Finding Blocks in Data: Biclustering, Multi-Way and Multi-Block Clustering in Python*](https://complexsystemsintelligence.github.io/biclustkit/book/). University of Pannonia, 2026. Open access (CC BY 4.0): [read online](https://complexsystemsintelligence.github.io/biclustkit/book/) · [PDF](https://complexsystemsintelligence.github.io/biclustkit/biclustkit-book.pdf) · [EPUB](https://complexsystemsintelligence.github.io/biclustkit/biclustkit-book.epub).
 - J. Abonyi: [*Fuzzy Clustering and Data Analysis in Python: The fuzzyclust Toolbox*](https://complexsystemsintelligence.github.io/fuzzyclust/book/). University of Pannonia, 2026. Open access (CC BY 4.0): [read online](https://complexsystemsintelligence.github.io/fuzzyclust/book/) · [PDF](https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.pdf) · [EPUB](https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub).
 - J. Abonyi, L. Nagy, T. Ruppert: [*Ontology-Based Development of Industry 4.0 and 5.0 Solutions for Smart Manufacturing and Production*](https://doi.org/10.1007/978-3-031-47444-6). Springer, 2024.
 - J. Abonyi, T. Czvetkó, G. M. Honti: [*Are Regions Prepared for Industry 4.0? The Industry 4.0+ Indicator System for Assessment*](https://doi.org/10.1007/978-3-030-53103-4). Springer, 2020.
